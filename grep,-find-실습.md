@@ -1,6 +1,6 @@
 
 
-① /etc/passwd 파일에서 user1이 들어간 행을 검색한다
+① /etc/passwd 파일에서 sist가 들어간 행을 검색한다
 
 ② find 명령으로 홈 디렉터리에서 data1.ln 파일을 검색한다
 
