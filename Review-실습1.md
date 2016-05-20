@@ -1,6 +1,6 @@
 
 
-*     1) pwd 명령을 실행하니 현재 위치가 /home/sist/linux_lab/day6이다. data1.cp 파일의 내용을 행 번호를 붙여서 출력하는 명령을 기술하시오.
+*     1) pwd 명령을 실행하니 현재 위치가 /home/sist/linux_lab/day7이다. data1.cp 파일의 내용을 행 번호를 붙여서 출력하는 명령을 기술하시오.
         (해당 파일이 없다면 etc/services 파일을 data1.cp로 복사해 놓고 1)번을 한다.)    
 
 *     2) 현재 디렉토리에 data1.cp 파일의 하드 링크를 data1-hard로 만드시오.
